@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Mi Chiquita Hermosa</title>
+    <link rel="stylesheet" href="color.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div class="hearts-background">
+            <div class="heart">❤</div>
+            <div class="heart">❤</div>
+            <div class="heart">❤</div>
+            <div class="heart">❤</div>
+            <div class="heart">❤</div>
+        </div>
+        
+        <h1 class="title">
+            <i class="fas fa-heart title-heart"></i>
+            ¿PUEDO SER TU SAN VALENTÍN?
+            <i class="fas fa-heart title-heart"></i>
+        </h1>
+        
+        <div class="image-container">
+              
+            <img id="noImage" class="hidden" src="piccover.jpg" alt="Por favor di que sí">
+            <img id="yesImage" class="hidden" src="piccover.jpg" alt="Feliz San Valentín">
+        </div>
+        
+        <div class="button-container">
+            <button id="yesBtn" class="button yes-button">
+                <i class="fas fa-heart"></i> ¡Sí, QUIERO! <i class="fas fa-heart"></i>
+            </button>
+            
+            <button id="noBtn" class="button no-button">
+                <i class="fas fa-times"></i> No quiero
+            </button>
+        </div>
+        
+        <div class="counter">
+            <p>Veces que me has rechazado: <span id="noCounter">0</span></p>
+            <p id="hint">TE AMO MI NIÑA ❤️</p>
+        </div>
+        
+    </div>
+    
+    <div id="fireworks"></div>
+    
+    <script src="java.js"></script>
+</body>
+</html>
